@@ -1,0 +1,199 @@
+/* h1{
+    color : red;
+}
+p
+{
+    color :cyan;
+}
+button{
+    color:darksalmon;
+    background-color: burlywood;
+}*/
+
+ /* body{
+    background-color: black;
+}  */
+
+
+/* colour property  = Used to set the colour of  foreground ( text , button , link ) 
+color red;
+color black;
+color pink;
+color yellow;
+color green;
+
+///////////////////////////////////////////////////////////////////
+
+
+
+background colour property = used to set the colour of background 
+
+background-color:red;
+
+
+///////////////////////////////////////////////////////////////////
+
+
+colour system =
+
+
+# RGB =   (RED , GREEN , BLUE)
+
+EX  , 
+color : rgd(0 , 255 , 0)     = Green colour
+color : rgd(255 , 0 , 0)     = Red colour
+color : rgd(0 ,  , 255)     = blue colour
+
+
+
+/////////////////////////////////////////////////////////////
+
+colour system = 
+
+
+#  Hex (Hexadecimal)
+
+Ex , 
+
+color : #ff0000;
+color : #00ff00;
+
+*/
+
+/* 
+body{
+    background-color: #ffff00;
+} */
+
+
+/*////////////////////////////  Selectors //////////////////////////////
+
+#//////////////////   Universal Selector  *{}     ///////////////// */
+
+
+/* *{
+    color : pink;
+} */
+
+
+/*
+#///////////////////   Element selector h1{}    /////////////////////
+
+
+
+h1{
+    colur : blue;
+}
+
+
+#/////////////////////ID selector  #myid{}    ////////////////////////
+
+
+
+#headingone{
+    color: aqua;
+}
+#headingtwo{
+    color: green;
+}
+#headingthree{
+    color: salmon;
+}
+
+
+
+#////////////////////// Class selector   .myclass{}     ////////////////////
+
+*/ 
+
+
+/* .myclass {
+    color: palevioletred;
+}
+
+
+body{
+    background-color: aqua;
+} */
+ 
+
+/* ////////////////////  practice set  1  //////////////////////// */
+/* 
+#box{
+
+    background-color: aqua;
+    color: green;
+} */
+
+
+/* /////////////////////////   Text properties  /////////////////////////// */
+
+
+/* #text{
+    text-align: right;
+}*/
+
+
+/* #text{
+    text-align: left;
+}  */
+
+
+/* #text{
+    text-align: center;
+} */
+
+/*  /////////   Text decoration  ////////// */
+
+
+/* #Ans{
+    text-align: center;
+    text-decoration:underline ;
+    text-decoration:overline;
+    text-decoration: red wavy underline ;
+}  
+
+a{
+    text-decoration: none;
+} */
+
+
+/* ///////////////  font weight ///////////////// */
+
+
+#A{
+    text-align: center;
+    font-weight: normal;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 225px;
+}
+
+#B{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 200px;
+}
+
+#C{
+    text-align: center;
+    font-style: italic;
+    font-size: 100px;
+    text-shadow:0cqmax;
+}
+
+#D{
+    text-align: center;
+    font-display: normal;
+    text-transform: capitalize;
+
+}
+
+#text1{
+    line-height: 50px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: lowercase;
+    
+}
+
+

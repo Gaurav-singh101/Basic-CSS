@@ -1,0 +1,82 @@
+/* #box1{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    font-size: 10px;
+}
+
+#box2{
+    height: 50px;
+    background-color: blue;
+    margin-left: 10%;
+    font-size: 2em;
+    width: 50px; 
+}  */
+
+
+/* //////////////////////////////  2  ///////////////////////////////////// */
+/* 
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+
+#box1{
+    position: fixed;
+}
+
+#box2{
+    position: relative;
+    top:0px;
+    left: 10px;
+
+
+}
+
+#box3{
+    position: absolute;
+    top: 10px;
+    left: 500px;
+
+
+}
+
+#box4{
+    position: sticky;
+    bottom: 0px;
+    width: 100%;
+
+} */
+
+
+
+/* //////////////////////////////////////////////////////////////////*/
+
+
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+} 
+
+#box5 { 
+    background-image: url("himalaya.jpg");
+    background-size:cover;
+}
+
+
+#box6 {
+    background-color: chartreuse;
+}
+
+
+body{
+    background-image:url("himalaya.jpg") ;
+    background-size: cover;
+}

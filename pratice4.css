@@ -1,0 +1,61 @@
+body{
+    background-color: cadetblue;
+    text-align: center;
+}
+
+div{
+    height: 200px;
+    width: 150px;
+    display: inline-block;
+    border: 2px solid black;
+}
+
+#container{
+    width: 600px;
+
+    height: 300px;
+
+    display: flex;
+
+    /* flex-direction: row; */
+
+    /* flex-direction: row-reverse; */
+
+    /* flex-direction: column-reverse; */
+
+    /* justify-content: flex-end; */
+
+    /* justify-content: center; */
+
+    /*justify-content: space-around; */
+
+    /* flex-wrap: wrap; */
+
+    /* align-items: center; */
+
+    /* align-content: flex-start; */
+}
+
+#box1{
+    background-color: chartreuse;
+
+}
+
+#box2{
+    background-color: darkred;
+    flex-shrink: 2;
+
+}
+
+#box3{
+    background-color: blue;
+
+}
+
+#box4{
+    background-color: rgb(222, 14, 101);
+}
+
+#box5{
+    background-color: darkgoldenrod;
+}
